@@ -80,3 +80,22 @@ function closePopup() {
         popup.close();
     }
 }
+// カラー画像を表示
+const popupImage =
+    document.getElementById("popupFishImage");
+
+popupImage.onload = function() {
+    console.log("画像読み込み成功！");
+};
+
+popupImage.onerror = function() {
+    console.log("画像読み込み失敗！");
+    console.log("読み込み先：", popupImage.src);
+};
+
+popupImage.src = new URL(
+    fishImages[id - 1],
+    document.baseURI
+).href;
+
+popupImage.alt = fishNames[id - 1];
