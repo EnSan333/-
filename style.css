@@ -139,22 +139,4 @@ p{
 }
 
 
-/* =========================
-   スマホ対応
-========================= */
 
-@media screen and (max-width: 600px) {
-
-    .title-area {
-        height: 400px;
-    }
-
-    .sun {
-        width: 350px;
-    }
-
-    .main-title {
-        width: 100%;
-    }
-
-}
