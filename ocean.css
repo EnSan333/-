@@ -35,13 +35,6 @@ body {
         no-repeat;
 
     background-attachment: fixed;
-
-    
-
-    font-family: ui-rounded, 'Hiragino Maru Gothic ProN',
-        Quicksand, Comfortaa, Manjari,
-        'Arial Rounded MT', 'Arial Rounded MT Bold',
-        Calibri, source-sans-pro, sans-serif;
 }
 .sun-image {
     position: fixed;
