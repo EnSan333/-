@@ -21,8 +21,8 @@ const fishImages = [
     "ビワコオオナマズ.PNG",
     "チョウザメ.PNG",
     "ミヤコタナゴ.PNG",
-    "アユ.PNG",
-    "ウミガメ.PNG",
+    "ayu.PNG",
+    "umigame.PNG",
     "オウグソクムシ.PNG"
 ];
 
