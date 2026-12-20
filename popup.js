@@ -14,16 +14,16 @@ const fishNames = [
 
 // 10種類の魚の画像
 const fishImages = [
-    "images-fish/ヤシガニ.PNG",
-    "images-fish/オウサンショウウオ.PNG",
-    "images-fish/ピラルクー.PNG",
-    "images-fish/ランチュー.PNG",
-    "images-fish/ビワコオオナマズ.PNG",
-    "images-fish/チョウザメ.PNG",
-    "images-fish/ミヤコタナゴ.PNG",
-    "images-fish/アユ.PNG",
-    "images-fish/ウミガメ.PNG",
-    "images-fish/オウグソクムシ.PNG"
+    "ヤシガニ.PNG",
+    "オウサンショウウオ.PNG",
+    "ピラルクー.PNG",
+    "ランチュー.PNG",
+    "ビワコオオナマズ.PNG",
+    "チョウザメ.PNG",
+    "ミヤコタナゴ.PNG",
+    "アユ.PNG",
+    "ウミガメ.PNG",
+    "オウグソクムシ.PNG"
 ];
 
 // 選択した魚の番号
