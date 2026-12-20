@@ -174,4 +174,21 @@ setInterval(() => {
         slide.style.transform = `translateX(-${currentSlide * 100}%)`;
     });
 }, 5000);
+// 水族館の写真を3枚表示する
+for (let i = 0; i < 3; i++) {
+
+    const img = document.getElementById(
+        "aquariumImage" + (i + 1)
+    );
+
+    img.onload = function() {
+        console.log("読み込み成功：" + img.src);
+    };
+
+    img.onerror = function() {
+        console.log("読み込み失敗：" + img.src);
+    };
+
+    img.src = aquarium.images[i];
+}
 
