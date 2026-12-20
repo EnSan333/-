@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../水族館"
+		},
+		{
+			"path": "Toppage"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ミニ水族館展"
+	}
+}

@@ -1,0 +1,308 @@
+/* =========================
+   ① 全体のデザイン
+========================= */
+
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    /* 2つの背景画像を同時に表示 */
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.7) 0%,
+            rgba(255, 255, 255, 0) 40%,
+            rgba(255, 255, 255, 0) 100%
+        ),
+        url("icon/無題28_20261221014653のコピー.PNG"),
+        url("icon/無題24_20261220232745.PNG");
+
+    background-size:
+        auto,
+        cover,
+        cover;
+
+    background-position:
+        center,
+        center bottom ,
+        center;
+
+    background-repeat:
+        no-repeat,
+        no-repeat,
+        no-repeat;
+
+    background-attachment: fixed;
+
+    
+
+    font-family: ui-rounded, 'Hiragino Maru Gothic ProN',
+        Quicksand, Comfortaa, Manjari,
+        'Arial Rounded MT', 'Arial Rounded MT Bold',
+        Calibri, source-sans-pro, sans-serif;
+}
+.sun-image {
+    position: fixed;
+
+    width: 400px;
+    height: auto;
+
+    top:-60px;
+    
+    left: -50px;
+
+    z-index: -60;
+
+    pointer-events: none;
+
+    /* 太陽を回転させる */
+    animation: sunRotate 20s linear infinite;
+
+    filter: drop-shadow(3px 4px 5px rgba(0, 0, 0, 0.336));
+}
+
+/* 回転アニメーション */
+@keyframes sunRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================
+   ② タイトル
+========================= */
+
+h2 {
+    font-family: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', 'Arial Rounded MT Bold', Calibri, source-sans-pro, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    font-size: 50px;
+    background-color: rgba(255, 255, 255, 0.488);
+    padding: 20px;
+    margin: 0;
+    color:rgb(13, 69, 129);
+}
+
+
+/* =========================
+   ③ 魚が泳ぐ画面
+========================= */
+
+.ocean {
+    position: relative;
+
+    width: 100%;
+    height: 85vh;
+    min-height: 400px;
+
+    overflow: hidden;
+
+    background: transparent;
+
+
+
+    
+
+}
+
+
+/* =========================
+   ④ 魚のボタン
+========================= */
+
+.ocean button {
+    position: absolute;
+
+    padding: 0;
+    border: none;
+
+    background: transparent;
+
+   
+}
+
+
+.ocean button img {
+    display: block;
+    width: 250px;
+    height: auto;
+
+    filter: brightness(0) saturate(50%)
+            invert(35%) sepia(30%)
+            saturate(1000%) hue-rotate(170deg)
+            drop-shadow(3px 4px 3px rgba(0, 0, 0, 0.422));
+
+    opacity: 1;
+}
+
+/* 魚のボタン */
+/* 魚にカーソルを合わせたとき */
+.ocean button img {
+    transition: transform 0.3s ease;
+}
+
+.ocean button:hover img {
+    transform: scale(1.15);
+    filter: brightness(0) saturate(50%)
+            invert(27%) sepia(30%)
+            saturate(1000%) hue-rotate(170deg)
+            drop-shadow(3px 4px 3px rgba(0, 0, 0, 0.422));
+}
+
+
+/* =========================
+   ⑦ ポップアップ
+========================= */
+
+#popup {
+    width: 600px;
+    max-width: 90vw;
+
+    padding: 30px;
+    box-sizing: border-box;
+
+    background-color: transparent;
+    color: rgb(18, 29, 70);
+
+    border: 2px solid transparent;
+    border-radius: 25px;
+
+    text-align: center;
+
+    cursor: auto;
+}
+
+
+/* =========================
+   ⑧ ポップアップの背景
+========================= */
+
+#popup::backdrop {
+     background: rgba(0, 0, 0, 0.523);
+    backdrop-filter: blur(10px);
+}
+
+/* =========================
+   ⑨ 魚の名前
+========================= */
+
+#fishName {
+    background-color: rgba(245, 245, 220, 0);
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: white;
+    font-family:  ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', 'Arial Rounded MT Bold', Calibri, source-sans-pro, sans-serif;
+}
+
+
+/* =========================
+   ⑩ ポップアップの魚
+========================= */
+
+#popupFishImage {
+    display: block;
+
+    width: 500px;
+    max-width: 200%;
+    max-height: 45vh;
+animation: fishPop 0.7s ease-out;
+
+    height: auto;
+    object-fit: contain;
+
+    margin: 20px auto 30px;
+
+    
+    /* 元のカラー */
+    filter: drop-shadow(3px 4px 3px rgba(0, 0, 0, 0.516));;
+;
+    opacity: 1;
+}
+@keyframes fishPop {
+    0% {
+        transform: scale(0);
+    }
+
+    70% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* =========================
+   ⑪ ポップアップのボタン
+========================= */
+
+.popup-buttons {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#popup button {
+    font-family:ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', 'Arial Rounded MT Bold', Calibri, source-sans-pro, sans-serif;;
+    color: rgb(17, 83, 153);
+    padding: 15px 25px;
+    font-weight: 100;
+    border: none;
+    border-radius: 50px;
+
+    background-color:rgb(98, 159, 220, 70%);
+    color: #0b4985;
+
+    font-size: 30px;
+    cursor: pointer;
+
+    transition: background-color 0.3s;
+}
+
+#popup button:hover {
+    background-color: rgba(140, 198, 255, 0.782);
+    font-weight: 900;
+    transform: scale(1.05);
+}
+
+/* 通常のカーソルを隠す */
+
+.ocean,
+.ocean button,
+.ocean button img {
+    cursor: none !important;
+}
+
+/* カーソルについてくる指の画像 */
+
+#fingerImage {
+    position: fixed;
+
+    width: 450px;
+    height: auto;
+    filter:drop-shadow(3px 4px 3px rgba(0, 0, 0, 0.288));
+
+    /* マウス操作を邪魔しない */
+    pointer-events: none;
+
+    /* 他の画像より手前に表示 */
+    z-index: 1000;
+
+    /* カーソル位置を調整 */
+    transform: translate(-30%, -95%);
+
+    /* 最初は非表示 */
+    display: none;
+}
