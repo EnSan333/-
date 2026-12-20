@@ -1,9 +1,9 @@
 const aquariums = {
   1: {
     images: [
-        "images-aquarium/すさみ水族館（建物）.jpeg",
-        "images-aquarium/すさみ水族館（建物の中）.jpeg",
-        "images-aquarium/すさみ水族館（バス）.jpg"
+        "すさみ水族館（建物）.jpeg",
+        "すさみ水族館（建物の中）.jpeg",
+        "すさみ水族館（バス）.jpg"
     ],
     name: "すさみ町立エビとカニの水族館",
     location: "和歌山県すさみ町",
@@ -13,9 +13,9 @@ const aquariums = {
 
   2: {
     images: [
-        "images-aquarium/赤目滝水族館（建物）.jpg",
-        "images-aquarium/赤目滝水族館（建物の中）.webp",
-        "images-aquarium/赤目滝水族館（建物の中１）.webp"
+        "赤目滝水族館（建物）.jpg",
+        "赤目滝水族館（建物の中）.webp",
+        "赤目滝水族館（建物の中１）.webp"
     ],
     name: "赤目滝水族館",
     location: "三重県名張市",
@@ -25,9 +25,9 @@ const aquariums = {
 // 3. ピラルクー
 3: {
     images: [
-      "images-aquarium/みなとやま水族館（建物）.webp",
-        "images-aquarium/みなとやま水族館（建物の中）.jpg",
-        "images-aquarium/みなとやま水族館（外.webp"
+      "みなとやま水族館（建物）.webp",
+        "みなとやま水族館（建物の中）.jpg",
+        "みなとやま水族館（外.webp"
     ],
     name: "みなとやま水族館",
     location: "兵庫県神戸市",
@@ -38,9 +38,9 @@ const aquariums = {
 // 4. ランチュウ
 4: {
     images: [
-        "images-aquarium/金魚のふるさと　郡山金魚資料館(建物).webp",
-        "images-aquarium/金魚のふるさと　郡山金魚資料館(中）.jpg",
-        "images-aquarium/金魚のふるさと　郡山金魚資料館（外）.webp"
+        "金魚のふるさと　郡山金魚資料館(建物).webp",
+        "金魚のふるさと　郡山金魚資料館(中）.jpg",
+        "金魚のふるさと　郡山金魚資料館（外）.webp"
     ],
     name: "金魚のふる里 郡山金魚資料館",
     location: "奈良県大和郡山市",
@@ -51,9 +51,9 @@ const aquariums = {
 // 5. ビワコオオナマズ
 5: {
     images: [
-        "images-aquarium/小さな水族館 びわこベース(建物）.jpg",
-        "images-aquarium/小さな水族館 びわこベース(中).jpg",
-        "images-aquarium/小さな水族館 びわこベース（バス）.avif"
+        "小さな水族館 びわこベース(建物）.jpg",
+        "小さな水族館 びわこベース(中).jpg",
+        "小さな水族館 びわこベース（バス）.avif"
     ],
     name: "小さな水族館 びわこベース",
     location: "滋賀県大津市",
@@ -64,9 +64,9 @@ const aquariums = {
 // 6. チョウザメ
 6: {
     images: [
-        "images-aquarium/世界一ちっちゃな水族館（建物）.jpg",
-        "images-aquarium/世界一ちっちゃな水族館（中）.jpg",
-        "images-aquarium/世界一ちっちゃな水族館（UFOキャッチャー）.jpeg"
+        "世界一ちっちゃな水族館（建物）.jpg",
+        "世界一ちっちゃな水族館（中）.jpg",
+        "世界一ちっちゃな水族館（UFOキャッチャー）.jpeg"
     ],
     name: "世界一ちっちゃな水族館",
     location: "千葉県銚子市",
@@ -77,9 +77,9 @@ const aquariums = {
 // 7. ミヤコタナゴ
 7: {
     images: [
-        "images-aquarium/井の頭自然文化園 .webp",
-        "images-aquarium/井の頭自然文化園 (水生物館).jpeg",
-        "images-aquarium/井の頭自然文化園 (水生物館)(中）.jpg"
+        "井の頭自然文化園 .webp",
+        "井の頭自然文化園 (水生物館).jpeg",
+        "井の頭自然文化園 (水生物館)(中）.jpg"
     ],
     name: "井の頭自然文化園 水生物園",
     location: "東京都武蔵野市",
@@ -90,9 +90,9 @@ const aquariums = {
 // 8. アユ
 8: {
     images: [
-        "images-aquarium/ぎょぎょランド – 豊川市赤塚山公園(建物）.jpg",
-        "images-aquarium/ぎょぎょランド – 豊川市赤塚山公園（公園）.jpg",
-        "images-aquarium/ぎょぎょランド – 豊川市赤塚山公園(中).jpg"
+        "ぎょぎょランド – 豊川市赤塚山公園(建物）.jpg",
+        "ぎょぎょランド – 豊川市赤塚山公園（公園）.jpg",
+        "ぎょぎょランド – 豊川市赤塚山公園(中).jpg"
     ],
     name: "赤塚山公園 ぎょぎょランド",
     location: "愛知県豊川市",
@@ -103,9 +103,9 @@ const aquariums = {
 // 9. ウミガメ
 9: {
     images: [
-        "images-aquarium/奄美市大浜海浜公園 | 奄美海洋展示館（建物）.jpeg",
-        "images-aquarium/奄美市大浜海浜公園 | 奄美海洋展示館(.jpg",
-        "images-aquarium/奄美市大浜海浜公園 | 奄美海洋展示館（中）.jpeg"
+        "奄美市大浜海浜公園 | 奄美海洋展示館（建物）.jpeg",
+        "奄美市大浜海浜公園 | 奄美海洋展示館(.jpg",
+        "奄美市大浜海浜公園 | 奄美海洋展示館（中）.jpeg"
     ],
     name: "奄美海洋展示館",
     location: "鹿児島県奄美市",
@@ -116,9 +116,9 @@ const aquariums = {
 // 10. オオグソクムシ
 10: {
     images: [
-        "images-aquarium/竹島水族館(建物).jpg",
-        "images-aquarium/竹島水族館（中）.jpg",
-        "images-aquarium/ホーム | 竹島水族館(.jpg"
+        "竹島水族館(建物).jpg",
+        "竹島水族館（中）.jpg",
+        "ホーム | 竹島水族館(.jpg"
     ],
     name: "竹島水族館",
     location: "愛知県蒲郡市",
